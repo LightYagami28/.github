@@ -1,6 +1,6 @@
 # File predefiniti della community
 
-[![Licenza][license-badge]][repo-url]
+![Linguaggio](https://img.shields.io/badge/Linguaggio-Python-3776AB?logo=python&logoColor=white) ![Licenza](https://img.shields.io/badge/Licenza-Proprietaria-red)
 [![Stelle][stars-badge]][repo-url]
 
 Questo repository contiene i file di comunità che GitHub applica ai repository
